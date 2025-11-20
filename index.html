@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-widht, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Tejiendo con amor</title> 
+    </head>
+
+    <body>
+        <header class="encabezado">
+            <div class="logo">
+            <h1 class="logo">Tejiendo Con Amor</h1>
+            <img class="imagen-logo" width="200" height="200"
+            src="imagenes/img_presentacion.jpeg" alt="Imágen de flores tejidas a crochet"/>
+            </div>
+            <nav class="nav-principal">
+                <ul clas="lista-nav">
+                    <li><a href="#">inicio</a></li>
+                    <li><a href="#products">productos</a></li>
+                    <li><a href="#">servicios</a></li>
+                    <li><a href="#contacts">contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="inicio" class="seccion-inicio">
+                <h2>Bienvenido a Tejiendo Con Amor</h2>
+                <article class="articulo-inicio">
+                <h3>Sobre mí</h3>
+                    <p>
+                        Soy Nohora, apasionada por el arte del crochet y la creación de piezas únicas hechas a mano. Este sitio nace del deseo de compartir mi trabajo y conectar con personas que valoran lo artesanal.
+                    </p>
+                    <p>Publicado el: <time datetime="2025-10-24">24 de octubre de 2025</time></p>
+                </article>
+                <article>
+                    <h3>Tejiendo con propósito</h3>
+                    <p>Más que productos, cada tejido es una historia. Creo en el valor de lo hecho con amor, en la sostenibilidad y en regalar detalles que transmiten afecto.</p>
+                    <p>Publicado el: <time datetime="2025-10-22">22 de octubre de 2025</time></p>
+                </article>
+                <p>
+                    Este espacio nace del deseo de compartir creaciones hechas a mano con dedicación, color y cariño. Aquí encontrarás piezas únicas tejidas a crochet, pensadas para acompañarte en momentos especiales o regalar afecto en forma de hilo. Cada puntada refleja el arte, la paciencia y el amor que ponemos en cada diseño.
+                </p>
+            </section>
+            <section id="products" class="seccion-productos">
+                <h2>Nuestros Productos</h2>
+                <p>Descubre nuestras creaciones tejidas a crochet, hechas con amor y dedicación especialmente para ti.</p>
+                <article class="card producto">
+                    <h3 class="producto_titulo">Rosas Individuales</h3>
+                    <div class="galeria-imagenes">
+                    <img  src="imagenes/rosa_amarilla.jpeg" alt="Rosa Amarilla" width="100" height="100">
+                    <img  src="imagenes/rosa_rosada.jpeg" alt="Rosa Rosada" width="100" height="100">
+                    <img  src="imagenes/rosa_amarillaemp.jpeg" alt="Rosa Amarilla con empaque" width="100" height="100">
+                    </div>
+                        <p class="producto_descripcion">
+                            Flores tejidas a mano en diferentes colores, ideal para decorar espacios o regalar con cariño.
+                            </p>
+                            <p><strong>Valor por unidad:$10.000</strong></p>
+                </article>
+                <article class="card producto">
+                    <h3 class="producto_titulo">macetas con Flores</h3>
+                    <div class="galeria-imagenes">
+                    <img  src="imagenes/macetafa.jpeg" alt="Maceta con flores azules" width="100" height="100">
+                    <img  src="imagenes/macetaflmed.jpeg" alt="Maceta con flores azules" width="100" height="100">
+                    <img  src="imagenes/macetafpe.jpeg" alt="Maceta con flores azules" width="100" height="100">
+                    <img  src="imagenes/macetape2col.jpeg" alt="Maceta con flores azules" width="100" height="100">
+                    </div>
+                    <p class="producto_descripcion">
+                        Pequeñas macetas con flores de colores de diferentes tamaños y estilos.
+                    </p>
+                    <p><strong>Valor por unidad:$15.000</strong></p>
+                    <div class="producto_acciones">
+                        <button class="btn btn--primary">ver más</button>
+                    </div>
+
+                </article>
+                 <article class="card producto">
+                    <h3 class="producto_titulo">muñecas en flor</h3>
+                    <div class="galeria-imagenes">
+                    <img  src="imagenes/muñecaazc.jpeg" alt="muñeca azul cerrada en forma de flor" width="100" height="100">
+                    <img  src="imagenes/muñecaaza.jpeg" alt="flor azul abierta en forma de muñeca" width="100" height="100">
+                    <img  src="imagenes/muñecarc.jpeg" alt="muñeca rosada cerrada en forma de flor" width="100" height="100">
+                    <img  src="imagenes/muñecara.jpeg" alt="flor rosada abierta en forma de muñeca" width="100" height="100">
+                    <img  src="imagenes/muñecagic.jpeg" alt="muñeca girasol cerrada en forma de flor" width="100" height="100">
+                    <img  src="imagenes/muñecagia.jpeg" alt="flor girasol abierta en forma de muñeca" width="100" height="100">
+                    </div>
+                    <p class="producto_descripcion">
+                        Preciosas flores que al abrirlas se convierten en una hermosa muñequita, un lindo detalle para cualquier ocación.
+                    </p>
+                    <p><strong>Valor por unidad:$30.000</strong></p>
+
+                </article>
+            </section>
+            <section id="tabproducts" class="seccion-tabla">
+                <table class="tabla-productos">
+                    <caption>tabla de productos</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">producto</th>
+                            <th scope="col">tamaño</th>
+                            <th scope="col">color</th>
+                            <th scope="col">precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Rosa Individual</td>
+                            <td>Grande</td>
+                            <td>Rojo</td>
+                            <td>$10.000</td>
+                        </tr>
+                        <tr>
+                            <td>Macetas Con Flores</td>
+                            <td>Pequeña</td>
+                            <td>Azul</td>
+                            <td>15.000</td>
+                        </tr>
+                        <tr>
+                            <td>Muñecas en flor</td>
+                            <td>Pequeña</td>
+                            <td>Rojo</td>
+                            <td>30.000</td>
+                        </tr>
+                
+                    </tbody>
+                </table>
+
+            </section>
+            <section id="Fcontacto" class="seccion-contacto">
+                <h2>Contactanos</h2>
+                <form class="formulario-contacto" action="#" method="post">
+                    <fieldset>
+                        <legend>Información personal</legend>
+                        <div class="campo">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre aquí" /><br><br>
+                        </div>
+                        <div class="campo">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{10}" placeholder="Solo números (10 dígitos)"/><br><br>
+                        </div>
+                        <div class="campo">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com" />
+                        </div>   
+                    </fieldset>
+                    <fieldset>
+                        <legend>Tipo de Consulta</legend><br>
+                        <div class="campo">
+                        <select id="tipo" name="tipo" required>
+                            <option value="">-- Selecciona una opción --</option>
+                            <option value="pedido">Pedido</option>
+                            <option value="sugerencia">Sugerencia</option>
+                            <option value="reclamo">Reclamo</option>
+                            <option value="otro">Otro</option>
+                        </select><br><br>
+
+                        <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea><br>
+                        </div>
+                        <input type="checkbox" name="privacidad" required />
+                            Acepto la política de privacidad<br><br>
+                            
+
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpiar</button>
+                    </fieldset>
+                    
+                </form>
+            </section>
+        </main>
+
+    </body>
+    
+   <footer id="contacts" class="pie-pagina">
+        <p>&copy; 2025 Tejiendo con amor. Todos los derechos reservados.</p>
+        <nav class="nav-footer">
+            <a href="https://facebook.com">Facebook</a> |
+            <a href="https://instagram.com">Instagram</a> |
+            <a href="https://twitter.com">Twitter</a>
+        </nav>
+
+        <p>Contacto: tejiendoconamor@gmail.com</p>
+    </footer>
+
+</html>
